@@ -1,0 +1,9 @@
+LDI Bike Display
+Copyright 2026 ItsYouTubeTime
+
+Licensed under the Apache License 2.0, see LICENSE.
+The font files in main/ui/fonts are licensed under the SIL Open Font License 1.1.
+Third-party components and their licenses are listed in THIRD_PARTY_NOTICES.txt.
+
+This product includes software developed at The Apache Software Foundation
+(http://www.apache.org/): Apache Mynewt NimBLE.

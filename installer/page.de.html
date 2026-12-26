@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rad-Display installieren</title>
+<style>
+:root{--bg:#f5f6f7;--fg:#14181d;--dim:#535c67;--line:#cfd5dc;--acc:#0b6f96;--on:#fff;--ok:#17693a;--bad:#a92a20}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1114;--fg:#f0f3f6;--dim:#a5afba;--line:#343c45;--acc:#35c2f0;--on:#04212b;--ok:#4cd07d;--bad:#ff7a70}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 20px 64px}h2{font-size:23px;margin:40px 0 8px}ul{padding-left:1.2em}h1{font-size:34px;line-height:1.15;margin:0 0 8px}
+p{margin:0 0 16px}.dim{color:var(--dim)}ol{padding-left:1.3em;margin:24px 0}li{margin:8px 0}
+button{font:600 19px system-ui,sans-serif;background:var(--acc);color:var(--on);border:0;border-radius:10px;padding:14px 26px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+label{display:flex;gap:10px;align-items:flex-start;margin:20px 0}input{width:20px;height:20px;margin-top:4px;flex:none}
+progress{width:100%;height:14px;accent-color:var(--acc);margin-top:20px}#status{margin:20px 0 0;font-weight:600;min-height:1.6em}
+.ok{color:var(--ok)}.bad{color:var(--bad)}#next{border-top:1px solid var(--line);margin-top:20px;padding-top:8px}
+details{margin-top:36px;color:var(--dim)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+</style></head><body><main>
+<h1>Rad-Display installieren</h1>
+<p class="dim">Version @VER@ für Waveshare ESP32-S3-Touch-AMOLED-2.41, Platine V2 (Rev2.0)</p>
+<ol><li>Display mit einem USB-C-Datenkabel an den Computer anschließen.</li>
+<li>Auf „Installieren“ klicken und im Fenster „USB JTAG/serial debug unit“ auswählen.</li>
+<li>Kabel stecken lassen, bis hier „Fertig“ steht.</li></ol>
+<label><input type="checkbox" id="erase"><span>Vorher alles löschen <span class="dim">(entfernt Kopplung, Seiten und Tour)</span></span></label>
+<button id="go">Installieren</button>
+<progress id="bar" max="100" value="0" hidden></progress>
+<p id="status" role="status"></p>
+<div id="next" hidden><p>Bleibt das Display dunkel, drücke einmal die RESET-Taste auf der Platine.</p></div>
+<h2>Rad koppeln</h2>
+<ol><li>Rad einschalten und die eBike Flow App verbinden. Die Rad-Software muss v19 oder neuer sein.</li>
+<li>Das Display ist beim ersten Start 5 Minuten lang koppelbar. Später: ganz nach links wischen bis zu den Einstellungen und „Rad koppeln“ antippen.</li>
+<li>In der App in den Einstellungen des Rads unter Komponenten ein neues Gerät hinzufügen, Zubehör wählen und „Rad Display“ bestätigen.</li></ol>
+<h2>Bedienung</h2>
+<ul><li><b>Seite wechseln:</b> wischen oder kurz die PWR-Taste drücken.</li>
+<li><b>Feld ändern:</b> Feld gedrückt halten und einen Wert auswählen.</li>
+<li><b>Seite umbauen:</b> Feld gedrückt halten, dann auf „Seite“ tippen. Dort änderst du Aufteilung und Reihenfolge und legst Seiten an oder löschst sie.</li>
+<li><b>Ohne Rad ausprobieren:</b> in den Einstellungen „Demo ohne Rad“ einschalten.</li>
+<li><b>Ein und aus:</b> PWR-Taste etwa zwei Sekunden halten.</li></ul>
+<h2>Hinweise</h2>
+<p class="dim">Inoffizielles Hobbyprojekt ohne Verbindung zu Bosch. Nutzung auf eigene Verantwortung, ohne Gewähr. Bediene das Display nur im Stand und lass dich beim Fahren nicht ablenken.</p>
+<details><summary>Protokoll</summary><pre id="log"></pre></details>
+<details><summary>Lizenzen</summary><pre>@NOTICES@</pre></details>
+</main>
+<script type="text/plain" id="fw">@FW@</script>
+<script>@JS@</script>
+</body></html>

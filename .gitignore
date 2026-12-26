@@ -1,0 +1,12 @@
+build*/
+dist/
+components/
+sdkconfig
+sdkconfig.old
+managed_components/
+node_modules/
+*.log
+test/build/
+test/out/
+test/de/
+test/en/
