@@ -1,4 +1,4 @@
-# LDI Bike Display
+# eBike Live Display
 
 [Deutsch](README.de.md) · **English**
 
