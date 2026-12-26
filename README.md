@@ -29,8 +29,8 @@ Assist level, range, motor power and navigation are not available, because the i
 
 ## Install
 
-1. Download `Install.html` from the [latest release](../../releases).
-2. Open it in Chrome or Edge and connect the display by USB-C.
+1. Open [`download/Install.html`](download/Install.html) and click the download icon (“Download raw file”) at the top right.
+2. Open the downloaded file in Chrome or Edge and connect the display by USB-C.
 3. Click **Install**.
 
 The [guide](docs/guide.en.md) covers pairing, operation, the battery and troubleshooting.
@@ -59,6 +59,7 @@ cd test && mkdir -p out && ./build/core_test && ./build/sim en
 | `main/core` | Protocol, trip values, pages, languages (no hardware needed) |
 | `main/ui` | Interface built with LVGL |
 | `main/hw` | Screen, touch, battery, clock, Bluetooth |
+| `download` | Ready-made installers and firmware, version 1.2.0 |
 | `installer` | Builds the single-file installer |
 | `test` | Tests and simulation |
 

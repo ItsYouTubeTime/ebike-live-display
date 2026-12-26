@@ -5,7 +5,7 @@
 ## Aufspielen
 
 1. Prüfe die Platine: Auf der V2 steht „Rev2.0“.
-2. Lade `Installieren.html` aus dem [Release](../../../releases) und öffne die Datei in Chrome oder Edge am Computer.
+2. Öffne [`Installieren.html`](../download/Installieren.html), klicke auf das Download-Symbol („Download raw file“) und öffne die geladene Datei in Chrome oder Edge am Computer.
 3. Schließe das Display mit einem USB-C-Datenkabel an.
 4. Klicke auf „Installieren“ und wähle „USB JTAG/serial debug unit“.
 5. Lass das Kabel stecken, bis „Fertig“ erscheint. Bleibt das Display dunkel, drücke einmal RESET.

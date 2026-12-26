@@ -5,7 +5,7 @@
 ## Install
 
 1. Check the board: V2 is marked “Rev2.0”.
-2. Download `Install.html` from the [release](../../../releases) and open it in Chrome or Edge on a computer.
+2. Open [`Install.html`](../download/Install.html), click the download icon (“Download raw file”) and open the downloaded file in Chrome or Edge on a computer.
 3. Connect the display with a USB-C data cable.
 4. Click “Install” and select “USB JTAG/serial debug unit”.
 5. Leave the cable plugged in until it says “Done”. If the display stays dark, press RESET once.

@@ -29,8 +29,8 @@ Unterstützungsstufe, Reichweite, Motorleistung und Navigation fehlen, weil die 
 
 ## Installieren
 
-1. `Installieren.html` aus dem [neuesten Release](../../releases) herunterladen.
-2. In Chrome oder Edge öffnen und das Display per USB-C anschließen.
+1. [`download/Installieren.html`](download/Installieren.html) öffnen und oben rechts auf das Download-Symbol („Download raw file“) klicken.
+2. Die heruntergeladene Datei in Chrome oder Edge öffnen und das Display per USB-C anschließen.
 3. Auf **Installieren** klicken.
 
 Die [Anleitung](docs/anleitung.de.md) erklärt Kopplung, Bedienung, Akku und Fehlersuche.
@@ -59,6 +59,7 @@ cd test && mkdir -p out && ./build/core_test && ./build/sim
 | `main/core` | Protokoll, Tourwerte, Seiten, Sprachen (ohne Hardware) |
 | `main/ui` | Oberfläche mit LVGL |
 | `main/hw` | Bildschirm, Touch, Akku, Uhr, Bluetooth |
+| `download` | Fertige Installationsdateien und Firmware, Version 1.2.0 |
 | `installer` | Baut die Installationsseite |
 | `test` | Tests und Simulation |
 
